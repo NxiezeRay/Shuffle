@@ -1,0 +1,127 @@
+{
+  "originalFilename": "example_image.jpg",
+  "originalWidth": 1024,
+  "originalHeight": 768,
+  "actualWidth": 1008,
+  "actualHeight": 756,
+  "rows": 16,
+  "cols": 16,
+  "tileWidth": 63,
+  "tileHeight": 47,
+  "seed": "a3f8b2c1-4d6e-4a9b-8f3c-1e2d3f4a5b6c",
+  "shuffleDate": "2026-01-18T01:47:00.000Z",
+  "tiles": [
+    {
+      "index": 0,
+      "originalX": 0,
+      "originalY": 0,
+      "shuffledX": 315,
+      "shuffledY": 188
+    },
+    {
+      "index": 1,
+      "originalX": 63,
+      "originalY": 0,
+      "shuffledX": 756,
+      "shuffledY": 423
+    },
+    {
+      "index": 2,
+      "originalX": 126,
+      "originalY": 0,
+      "shuffledX": 189,
+      "shuffledY": 141
+    },
+    {
+      "index": 3,
+      "originalX": 189,
+      "originalY": 0,
+      "shuffledX": 567,
+      "shuffledY": 329
+    },
+    {
+      "index": 4,
+      "originalX": 252,
+      "originalY": 0,
+      "shuffledX": 0,
+      "shuffledY": 94
+    },
+    {
+      "index": 5,
+      "originalX": 315,
+      "originalY": 0,
+      "shuffledX": 441,
+      "shuffledY": 235
+    },
+    {
+      "index": 6,
+      "originalX": 378,
+      "originalY": 0,
+      "shuffledX": 693,
+      "shuffledY": 470
+    },
+    {
+      "index": 7,
+      "originalX": 441,
+      "originalY": 0,
+      "shuffledX": 126,
+      "shuffledY": 188
+    },
+    {
+      "index": 8,
+      "originalX": 504,
+      "originalY": 0,
+      "shuffledX": 378,
+      "shuffledY": 282
+    },
+    {
+      "index": 9,
+      "originalX": 567,
+      "originalY": 0,
+      "shuffledX": 630,
+      "shuffledY": 517
+    },
+    {
+      "index": 10,
+      "originalX": 630,
+      "originalY": 0,
+      "shuffledX": 252,
+      "shuffledY": 47
+    },
+    {
+      "index": 11,
+      "originalX": 693,
+      "originalY": 0,
+      "shuffledX": 819,
+      "shuffledY": 376
+    },
+    {
+      "index": 12,
+      "originalX": 756,
+      "originalY": 0,
+      "shuffledX": 63,
+      "shuffledY": 141
+    },
+    {
+      "index": 13,
+      "originalX": 819,
+      "originalY": 0,
+      "shuffledX": 504,
+      "shuffledY": 329
+    },
+    {
+      "index": 14,
+      "originalX": 882,
+      "originalY": 0,
+      "shuffledX": 945,
+      "shuffledY": 564
+    },
+    {
+      "index": 15,
+      "originalX": 945,
+      "originalY": 0,
+      "shuffledX": 189,
+      "shuffledY": 0
+    }
+  ]
+}
